@@ -1,0 +1,86 @@
+<DOCTYPE HTML>
+<html>
+<head>
+<title>exam</title>
+</head>
+<body bgcolor="lightgreen">
+
+<form name="exam" onsubmit="return Submit()" method="get">
+
+<h1><b>ONLINE EXAM</b></h1>
+
+<label>Name:</label>
+<input type="text" name="name">
+<br>
+<br>
+<label>Register no:</label>
+<input type="text" name="reg">
+<br><br>
+<label>Date of exam:</label>
+<input type="date" name="date">
+<br>
+<br>
+<h3><center>QUESTIONS</center></h3>
+<p><center>Attend all the question</center></p>
+<br><br>
+1.What does HTML stand for ?
+<br><br>
+<input type="radio" name="q1" value="a">HYPER TEXT MARKUP LANGUAGE<br>
+<input type="radio" name="q1" value="b">HYPER TEXT MAKEUP LANGUAGE<br>
+<input type="radio" name="q1" value="c">HIGH TEXT MACHINE LANGUAGE<br>
+2.What does CSS stand for ?
+<br><br>
+<input type="radio" name="q2" value="a">CASCADIND STYLE SHEETS<br>
+<input type="radio" name="q2" value="b">CREATIVE STYLE SHEETS<br>
+<input type="radio" name="q2" value="c">COMPUTER STYLE SHEETS<br>
+3.Which tag is used to creat a hyperlink?
+<br><br>
+<input type="radio" name="q3" value="a">&lt;a&gt;<br>
+<input type="radio" name="q3" value="b">&lt;p&gt;<br>
+<input type="radio" name="q3" value="c">&lt;h1&gt;<br>
+4.what is the difference between opening and closing tags?
+<br><br>
+<input type="radio" name="q4" value="a">both have slash<br>
+<input type="radio" name="q4" value="b">closing have slash<br>
+<input type="radio" name="q4" value="c">opening have slash<br>
+5.which tages is used for insert image?
+<br><br>
+<input type="radio" name="q5" value="a">&lt;img&gt;<br>
+<input type="radio" name="q5" value="b">&lt;table&gt;<br>
+<input type="radio" name="q5" value="c">&lt;body&gt;<br>
+
+<center>
+<input type="submit" value="Submit">
+<input type ="reset"  value="Reset">
+</center>
+</form>
+<script>
+function Submit()
+{
+if(document.exam.name.value==""||document.exam.name.value==null)
+{
+alert("please enter your name");
+return false;
+}
+if(document.exam.reg.value==""||document.exam.reg.value==null)
+{
+alert("please enter your register number");
+return false;
+}
+var m=0;
+if(document.exam.q1.value=="a")
+m=m+1;
+if(document.exam.q2.value=="a")
+m=m+1;
+if(document.exam.q3.value=="a")
+m=m+1;
+if(document.exam.q4.value=="b")
+m=m+1;
+if(document.exam.q5.value=="a")
+m=m+1;
+alert("Thank you for attending the exam.    your score is "+m+" out of 5/");
+return false;
+}
+</script>
+</body>
+</html>
